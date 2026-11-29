@@ -1,1 +1,0 @@
-import{j as o}from"./index-CH4oUd4G.js";import{A as s,a as t}from"./auth-form-C7Z9f_OW.js";const i=()=>o.jsx(s,{title:"Welcome back",sub:"Sign in to sync your résumé, drafts and tracked applications across devices.",children:o.jsx(t,{mode:"signin"})});export{i as component};
