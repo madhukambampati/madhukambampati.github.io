@@ -1,1 +1,0 @@
-import{j as t}from"./index-D1l9lLZh.js";import{A as o,a}from"./auth-form-CdX0rmjF.js";const n=()=>t.jsx(o,{title:"Create your account",sub:"Anything you've already set up as a guest moves into your account automatically.",children:t.jsx(a,{mode:"signup"})});export{n as component};
