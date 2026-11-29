@@ -1,0 +1,1 @@
+import{j as o}from"./index-BF_R-V48.js";import{A as s,a as t}from"./auth-form-DHpAZaMe.js";const i=()=>o.jsx(s,{title:"Welcome back",sub:"Sign in to sync your résumé, drafts and tracked applications across devices.",children:o.jsx(t,{mode:"signin"})});export{i as component};

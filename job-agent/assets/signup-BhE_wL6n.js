@@ -1,0 +1,1 @@
+import{j as t}from"./index-BF_R-V48.js";import{A as o,a}from"./auth-form-DHpAZaMe.js";const n=()=>t.jsx(o,{title:"Create your account",sub:"Anything you've already set up as a guest moves into your account automatically.",children:t.jsx(a,{mode:"signup"})});export{n as component};
